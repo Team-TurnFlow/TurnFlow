@@ -11,6 +11,7 @@ venv/
 # Secrets / Environment
 .env
 .env.*
+!.env.example
 *.pem
 *.key
 secrets/
@@ -35,6 +36,11 @@ outputs/
 *.zip
 *.tar
 *.tar.gz
+
+# Frontend / Node
+node_modules/
+dist/
+.vite/
 
 # OS / Editors
 .DS_Store
